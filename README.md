@@ -33,7 +33,7 @@
 
 | Путь | Что это |
 |---|---|
-| `debloat/ct07-debloat.sh` | **Деблоатер**: ставит Key* из `apk/`, удаляет стоковый мусор, включает adoptable SD |
+| `debloat/ct07-debloat.sh` | **Деблоатер**: ставит основные Key* из `apk/`, удаляет стоковый мусор, включает adoptable SD |
 | `debloat/ct07-debloat.ps1`, `.bat` | То же для Windows (PowerShell); на Windows не проверялось |
 | `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
 | `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
@@ -78,6 +78,10 @@ Android SDK (aapt2). Перед удалением каждого пакета �
 ```sh
 ./scripts/fetch-tt9.sh
 ```
+
+`KeyBrowser`, `KeyGram` и `KeyVPN` в деблоатер не входят: это крупные
+необязательные приложения. Их удобнее ставить из их репозиториев (`./install.sh`)
+или вручную: `./scripts/ct07-install.sh apk/KeyBrowser.apk .BrowserActivity`.
 
 ## Сборка приложений
 

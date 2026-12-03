@@ -1,7 +1,8 @@
 # Готовые APK
 
 Собраны из соответствующих репозиториев приложений на 2026-12-04.
-Ставятся деблоатером (`debloat/ct07-debloat.sh --apply --install`) или вручную:
+Основные приложения ставит деблоатер (`debloat/ct07-debloat.sh --apply --install`),
+остальные — вручную:
 
 ```sh
 ./scripts/ct07-install.sh apk/KeyClock.apk .ClockActivity
