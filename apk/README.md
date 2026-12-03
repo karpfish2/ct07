@@ -1,0 +1,37 @@
+# Готовые APK
+
+Собраны из соответствующих репозиториев приложений на 2026-12-04.
+Ставятся деблоатером (`debloat/ct07-debloat.sh --apply --install`) или вручную:
+
+```sh
+./scripts/ct07-install.sh apk/KeyClock.apk .ClockActivity
+```
+
+| Файл | Пакет | Примечание |
+|---|---|---|
+| `KeyLauncher.apk` | `io.github.keylauncher` | главный экран; ставится последним |
+| `KeyCalc.apk` | `io.github.keycalc` | |
+| `KeyClock.apk` | `io.github.keyclock` | |
+| `KeyGallery.apk` | `io.github.keygallery` | |
+| `KeyRecorder.apk` | `io.github.keyrec` | |
+| `KeyFiles.apk` | `io.github.keyfiles` | |
+| `KeyCalendar.apk` | `io.github.keycal` | |
+| `KeyMusic.apk` | `io.github.keymusic` | |
+| `KeyContacts.apk` | `io.github.keycontacts` | |
+| `KeyPhone.apk` | `io.github.keyphone` | назначается звонилкой по умолчанию |
+| `KeySMS.apk` | `io.github.keysms` | назначается SMS-приложением по умолчанию |
+| `KeySnake.apk` | `io.github.keysnake` | |
+| `T9Support.apk` | `com.sprd.t9env` | пустышка для T9-клавиатуры |
+| `KeyBrowser.apk` | `io.github.keybrowser` | |
+| `KeyGram.apk` | `io.github.keygram` | 10 МБ, внутри TDLib |
+| `KeyVPN.apk` | `io.github.keyvpn` | 12 МБ, внутри Xray |
+
+**TT9.apk** (Traditional T9 v60.0 full, 214 МБ) в репозиторий не входит: GitHub
+не принимает файлы больше 100 МБ. Скачайте его в эту папку:
+
+```sh
+./scripts/fetch-tt9.sh
+```
+
+Без `apk/TT9.apk` деблоатер не заменит стоковую клавиатуру Nikie, но остальное
+сделает. `SHA256SUMS` — контрольные суммы приложенных APK.

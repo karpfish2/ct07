@@ -1,0 +1,34 @@
+.DS_Store
+*.log
+
+# Приложения — отдельные git-репозитории
+/apps/
+/skill
+
+# Локальные исходники и артефакты, не входящие в главный репозиторий
+/.claude/
+/apk/.claude/
+/firmware/
+/tools/
+/root/
+
+# Материалы по вирусам — в репозитории ct07-clean
+/VIRUS-REMOVAL.md
+/ct07-stock-viruses-4pda.md
+/ct07-viruses-status.md
+/build_virus_report.py
+/ct07_posts.json
+
+# Данные, которые деблоатер создаёт при работе
+/debloat/backup/
+/debloat/logs/
+/debloat/odex/
+/debloat/sdcard_backup/
+/debloat/scan/
+/debloat/uninstall_log*.txt
+
+# Сборки
+**/build/
+
+# TT9 — 214 МБ, GitHub не примет; скачивается scripts/fetch-tt9.sh
+/apk/TT9.apk

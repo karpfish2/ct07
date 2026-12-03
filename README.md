@@ -1,0 +1,123 @@
+# Ctyon CT07 — приложения, деблоатер и очистка прошивки
+
+Кнопочный смартфон **Ctyon CT07**: Android 6.0 (API 23), MT6737M, 512 МБ ОЗУ,
+экран 240×320 ldpi (120 dpi), **без сенсора** — только D-pad, OK, две софт-клавиши,
+зелёная/красная и цифры. Прошивка `F1_S1_180716`.
+
+Это главный репозиторий проекта: здесь лежат деблоатер, готовые APK и ссылки на
+отдельные репозитории приложений. Каждое приложение — самостоятельный репозиторий
+со своим исходным кодом, `build.sh` и `install.sh`.
+
+## Репозитории приложений
+
+| Приложение | Что делает | Репозиторий |
+|---|---|---|
+| **KeyLauncher** | главный экран, сетка 2×2/3×3, Material You, блокировка красной кнопкой | [ct07-keylauncher](https://github.com/karpfish2/ct07-keylauncher) |
+| **KeyCalc** | калькулятор с историей и вторым слоем клавиш | [ct07-keycalc](https://github.com/karpfish2/ct07-keycalc) |
+| **KeyClock** | часы, будильник, таймер, секундомер | [ct07-keyclock](https://github.com/karpfish2/ct07-keyclock) |
+| **KeyGallery** | галерея, видеоплеер, обрезка фото | [ct07-keygallery](https://github.com/karpfish2/ct07-keygallery) |
+| **KeyRecorder** | диктофон с фоновой записью | [ct07-keyrecorder](https://github.com/karpfish2/ct07-keyrecorder) |
+| **KeyFiles** | файловый менеджер, выбор файлов, просмотр текста | [ct07-keyfiles](https://github.com/karpfish2/ct07-keyfiles) |
+| **KeyCalendar** | календарь с событиями и напоминаниями | [ct07-keycalendar](https://github.com/karpfish2/ct07-keycalendar) |
+| **KeyMusic** | музыкальный плеер, плейлисты, фон и MediaSession | [ct07-keymusic](https://github.com/karpfish2/ct07-keymusic) |
+| **KeyContacts** | контакты, поиск T9, SIM, vCard | [ct07-keycontacts](https://github.com/karpfish2/ct07-keycontacts) |
+| **KeyPhone** | журнал, набор, свой экран разговора | [ct07-keyphone](https://github.com/karpfish2/ct07-keyphone) |
+| **KeySMS** | SMS-клиент с T9 и двумя SIM | [ct07-keysms](https://github.com/karpfish2/ct07-keysms) |
+| **KeySnake** | ретро-змейка в стиле ЖК-экрана | [ct07-keysnake](https://github.com/karpfish2/ct07-keysnake) |
+| **T9Support** | пустышка `com.sprd.t9env` для совместимости с T9 | [ct07-t9support](https://github.com/karpfish2/ct07-t9support) |
+| **KeyBrowser** | браузер на системном WebView с управлением кнопками | [ct07-keybrowser](https://github.com/karpfish2/ct07-keybrowser) |
+| **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
+| **KeyVPN** | VPN-клиент на Xray с TUN | [ct07-keyvpn](https://github.com/karpfish2/ct07-keyvpn) |
+
+## Что в этом репозитории
+
+| Путь | Что это |
+|---|---|
+| `debloat/ct07-debloat.sh` | **Деблоатер**: ставит Key* из `apk/`, удаляет стоковый мусор, включает adoptable SD |
+| `debloat/ct07-debloat.ps1`, `.bat` | То же для Windows (PowerShell); на Windows не проверялось |
+| `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
+| `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
+| `apk/` | Готовые APK Key* и T9Support (TT9 скачивается отдельно, см. `apk/README.md`) |
+| `scripts/build.sh` | Сборка APK без Gradle: aapt2 → javac → d8 → zipalign → apksigner |
+| `scripts/ct07-install.sh` | Установка APK на CT07 с обходом «режима мыши» |
+| `scripts/fetch-tt9.sh` | Скачать Traditional T9 v60.0 full в `apk/TT9.apk` |
+
+Исходники приложений в этот репозиторий не входят — они в отдельных репозиториях
+из таблицы выше. Так каждое приложение можно собирать и обновлять независимо.
+
+## Деблоатер
+
+По умолчанию скрипт только показывает план, ничего не меняя:
+
+```sh
+./debloat/ct07-debloat.sh
+```
+
+Выполнить всё (установка приложений → debloat → перенос на SD → перезагрузка):
+
+```sh
+./debloat/ct07-debloat.sh --apply
+```
+
+Полезные варианты:
+
+```sh
+./debloat/ct07-debloat.sh --apply --install          # только установить приложения
+./debloat/ct07-debloat.sh --apply --debloat          # только удалить стоковое
+./debloat/ct07-debloat.sh --apply --adopt-sd         # только SD-карта как внутренняя
+./debloat/ct07-debloat.sh --apply --color red        # цвет всех Key* без вопроса
+./debloat/ct07-debloat.sh --apply --no-reboot        # без перезагрузки
+```
+
+Требования: `adb` в `PATH`, подключённый CT07 с включённой отладкой по USB,
+Android SDK (aapt2). Перед удалением каждого пакета скрипт выгружает его APK и odex
+в `debloat/backup/<дата>/`; удаление системных приложений необратимо без сброса.
+
+Для замены клавиатуры положите `TT9.apk` в `apk/`:
+
+```sh
+./scripts/fetch-tt9.sh
+```
+
+## Сборка приложений
+
+Gradle не нужен. В каждом репозитории приложения:
+
+```sh
+./build.sh      # → build/app.apk (у KeyLauncher — build/KeyLauncher.apk)
+./install.sh    # установка на подключённый CT07
+```
+
+Приложения написаны под API 23 без AndroidX и Kotlin, весь экран рисует один
+кастомный View. Подпись — debug-ключ `~/.android/debug.keystore`; если его потерять,
+обновить приложения поверх не получится.
+
+## Удаление вирусов и закладок прошивки
+
+Инструкция по очистке стока и Magisk-модуль **ct07-clean** — в отдельном
+репозитории: [karpfish2/ct07-clean](https://github.com/karpfish2/ct07-clean).
+
+Там:
+- `VIRUS-REMOVAL.md` — пошаговая инструкция: что удалить без root, как снять дамп,
+  поставить Magisk v30.7, отключить компоненты закладок в Settings/SystemUI;
+- `ct07-clean` — модуль: маскирует вредоносные APK, закрывает сеть для uid 1000
+  и известные C2-адреса, выключает captive portal;
+- `scan/ct07-malware-scan.sh` — сканер, который ничего не меняет на телефоне;
+- документация по найденным закладкам.
+
+## Что важно знать про CT07
+
+1. **«Режим мыши»**: прошивка включает курсор вместо D-pad для каждого нового или
+   обновлённого приложения и сама дописывает пакет в `mouse_support_list`. Лечится
+   через `WRITE_SECURE_SETTINGS` и чистку списка; `install.sh` делает это при установке.
+2. **Системные приложения** нельзя обратимо отключить: работает только
+   `pm uninstall -k --user 0`, вернуть почти нельзя без сброса.
+3. **Красная кнопка = HOME**. Блокировка экрана — через DeviceAdmin (`force-lock`).
+4. **Экран блокировки** из adb не снимается; скриншоты при нём бесполезны.
+5. **Память**: 512 МБ ОЗУ, поэтому приложения намеренно маленькие (30–60 КБ APK,
+   без AndroidX), а тяжёлые вещи вроде TDLib и Xray — отдельные крупные проекты.
+
+## Лицензии
+
+Сторонние компоненты сохраняют свои лицензии: TDLib — BSL-1.0, quirc — ISC,
+Xray-core — MPL-2.0. Собственный код проекта — без явной лицензии, если не указано иное.

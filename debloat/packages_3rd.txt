@@ -1,0 +1,2 @@
+package:io.github.keycalc
+package:io.github.keylauncher
