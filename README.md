@@ -38,6 +38,7 @@
 | `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
 | `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
 | `apk/` | Готовые APK Key* и T9Support (TT9 скачивается отдельно, см. `apk/README.md`) |
+| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.0](https://github.com/karpfish2/ct07/releases/tag/v1.0) со всеми APK сразу |
 | `scripts/build.sh` | Сборка APK без Gradle: aapt2 → javac → d8 → zipalign → apksigner |
 | `scripts/ct07-install.sh` | Установка APK на CT07 с обходом «режима мыши» |
 | `scripts/fetch-tt9.sh` | Скачать Traditional T9 v60.0 full в `apk/TT9.apk` |
@@ -100,6 +101,7 @@ Gradle не нужен. В каждом репозитории приложен�
 
 Инструкция по очистке стока и Magisk-модуль **ct07-clean** — в отдельном
 репозитории: [karpfish2/ct07-clean](https://github.com/karpfish2/ct07-clean).
+Готовый модуль: [ct07-clean v2](https://github.com/karpfish2/ct07-clean/releases/tag/v2).
 
 Там:
 - `VIRUS-REMOVAL.md` — пошаговая инструкция: что удалить без root, как снять дамп,
