@@ -31,6 +31,41 @@
 | **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
 | **KeyVPN** | VPN-клиент на Xray с TUN | [ct07-keyvpn](https://github.com/karpfish2/ct07-keyvpn) |
 
+## Скриншоты
+
+Сняты на самом CT07 (240×320). У T9Support нет интерфейса.
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/keylauncher.png" width="160"><br><b>KeyLauncher</b></td>
+<td align="center"><img src="docs/screenshots/keycalc.png" width="160"><br><b>KeyCalc</b></td>
+<td align="center"><img src="docs/screenshots/keyclock.png" width="160"><br><b>KeyClock</b></td>
+<td align="center"><img src="docs/screenshots/keygallery.png" width="160"><br><b>KeyGallery</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/keyrecorder.png" width="160"><br><b>KeyRecorder</b></td>
+<td align="center"><img src="docs/screenshots/keyfiles.png" width="160"><br><b>KeyFiles</b></td>
+<td align="center"><img src="docs/screenshots/keycalendar.png" width="160"><br><b>KeyCalendar</b></td>
+<td align="center"><img src="docs/screenshots/keymusic.png" width="160"><br><b>KeyMusic</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/keycontacts.png" width="160"><br><b>KeyContacts</b></td>
+<td align="center"><img src="docs/screenshots/keyphone.png" width="160"><br><b>KeyPhone</b></td>
+<td align="center"><img src="docs/screenshots/keysms.png" width="160"><br><b>KeySMS</b></td>
+<td align="center"><img src="docs/screenshots/keysnake.png" width="160"><br><b>KeySnake</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/keytorch.png" width="160"><br><b>KeyTorch</b></td>
+<td align="center"><img src="docs/screenshots/keymagisk.png" width="160"><br><b>KeyMagisk</b></td>
+<td align="center"><img src="docs/screenshots/keybrowser.png" width="160"><br><b>KeyBrowser</b></td>
+<td align="center"><img src="docs/screenshots/keygram.png" width="160"><br><b>KeyGram</b></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/keyvpn.png" width="160"><br><b>KeyVPN</b></td>
+<td></td><td></td><td></td>
+</tr>
+</table>
+
 ## Что в этом репозитории
 
 | Путь | Что это |
