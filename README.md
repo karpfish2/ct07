@@ -24,6 +24,7 @@
 | **KeyPhone** | журнал, набор, свой экран разговора | [ct07-keyphone](https://github.com/karpfish2/ct07-keyphone) |
 | **KeySMS** | SMS-клиент с T9 и двумя SIM | [ct07-keysms](https://github.com/karpfish2/ct07-keysms) |
 | **KeySnake** | ретро-змейка в стиле ЖК-экрана | [ct07-keysnake](https://github.com/karpfish2/ct07-keysnake) |
+| **KeyBlocks** | тетрис: стакан 10×20, 7 фигур, запас, уровни | [ct07-keyblocks](https://github.com/karpfish2/ct07-keyblocks) |
 | **KeyTorch** | фонарик, стробоскоп, SOS и азбука Морзе | [ct07-keytorch](https://github.com/karpfish2/ct07-keytorch) |
 | **KeyMagisk** | управление Magisk с кнопок: root, модули, DenyList, журнал | [ct07-keymagisk](https://github.com/karpfish2/ct07-keymagisk) |
 | **T9Support** | пустышка `com.sprd.t9env` для совместимости с T9 | [ct07-t9support](https://github.com/karpfish2/ct07-t9support) |
@@ -62,7 +63,8 @@
 </tr>
 <tr>
 <td align="center"><img src="docs/screenshots/keyvpn.png" width="160"><br><b>KeyVPN</b></td>
-<td></td><td></td><td></td>
+<td align="center"><img src="docs/screenshots/keyblocks.png" width="160"><br><b>KeyBlocks</b></td>
+<td></td><td></td>
 </tr>
 </table>
 
