@@ -1,0 +1,25 @@
+Всем привет. Поделюсь итогом нескольких дней с CT07: свои приложения под кнопки, деблоатер и обезвреживание заводских закладок через root. Всё проверено на моём аппарате, прошивка F1_S1_180716, Android 6.0.
+
+[b]Приложения[/b]
+Переписал основные стоковые с нуля: лаунчер, телефон, SMS, контакты, часы, календарь, музыка, галерея, файлы, диктофон, калькулятор, браузер, Telegram (TDLib). API 23 без AndroidX, Kotlin и Gradle, один View на Canvas, APK 25–70 КБ, управление только кнопками, Material You. Памяти едят в разы меньше стока: контакты 4,8 МБ против 21,9, телефон 4,4 против 20,5, лаунчер ~5 против 14–20. Каждое приложение само убирает себя из «режима мыши».
+Стоковую клавиатуру Nikie удалил: она шлёт набранное на s.coooie.com:9092. Вместо неё Traditional T9 v60 (v61 требует Android 7) и пустышка com.sprd.t9env, без которой T9 ругается «Nikie soft envirnment error 2».
+
+[b]Деблоатер[/b]
+debloat/ct07-debloat.sh без ключей только показывает план. С --apply ставит Key* и TT9, удаляет стоковый мусор и заменённые приложения (APK и odex сначала сохраняет в debloat/backup/), включает SD как внутреннюю память и ставит общий цвет. Стоковые Dialer (нужен для 112) и Сообщения (сотовое вещание) не трогает.
+
+[b]Закладки[/b]
+Без root удаляются tihomobi.sms.indication (платные SMS), adups.fota, via.bypass, nbbsw.compatiblemark, стоковый лаунчер и Nikie. Ещё две сидят в системных Settings и SystemUI (uid 1000):
+[spoiler=Подробности]
+[b]Settings.apk[/b]: assets/d.zip — это APK org.in.schedulerlib2 под XOR 0x2F. C2 mzeibiyr.com и ywupscsff.com, права INSTALL_PACKAGES/DELETE_PACKAGES, то есть может молча ставить и удалять приложения. Будит телефон раз в час.
+[b]SystemUI.apk[/b]: assets/license_01/03 — ZIP с Lua-скриптами (интерпретатор libkey.so), адрес сервера собирается на лету, hosts не поможет. Фейковый GCM (процесс .info). Плюс FOTA-клиент com.fota.wirelessupdate (процесс .google), которого, кажется, не было в теме: ходит на app.fota.digitimetech.com / 112.124.58.101 и после удаления Adups.
+[/spoiler]
+
+[b]Root и модуль ct07-clean[/b]
+Дамп через mtkclient, загрузчик разблокировать не нужно (seccfg пустой). Magisk 30.7 в boot (последний для Android 6), pm disable для 12 компонентов закладок. Модуль ct07-clean (системлесс): маскирует APK закладок и libhero*.so, закрывает сеть для uid 1000 (кроме loopback и DHCP) и известные C2 для всех, выключает проверку captive portal.
+Цена: у system_server нет NTP и A-GPS, время от оператора. Код закладок остаётся в прошивке, так что основные аккаунты на этом телефоне держать не стоит.
+
+[b]Ссылки[/b]
+Приложения, деблоатер, APK: [url=https://github.com/karpfish2/ct07]github.com/karpfish2/ct07[/url]
+Модуль и гайд по вирусам: [url=https://github.com/karpfish2/ct07-clean]github.com/karpfish2/ct07-clean[/url]
+
+Не работает или не проверено: MMS в KeySMS, реальные SMS (не было SIM). KeyGram с аккаунтом ест 65–80 МБ. Если интересно, распишу сборку и root подробнее.
