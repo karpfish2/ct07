@@ -24,6 +24,7 @@
 | **KeyPhone** | журнал, набор, свой экран разговора | [ct07-keyphone](https://github.com/karpfish2/ct07-keyphone) |
 | **KeySMS** | SMS-клиент с T9 и двумя SIM | [ct07-keysms](https://github.com/karpfish2/ct07-keysms) |
 | **KeySnake** | ретро-змейка в стиле ЖК-экрана | [ct07-keysnake](https://github.com/karpfish2/ct07-keysnake) |
+| **KeyTorch** | фонарик, стробоскоп, SOS и азбука Морзе | [ct07-keytorch](https://github.com/karpfish2/ct07-keytorch) |
 | **T9Support** | пустышка `com.sprd.t9env` для совместимости с T9 | [ct07-t9support](https://github.com/karpfish2/ct07-t9support) |
 | **KeyBrowser** | браузер на системном WebView с управлением кнопками | [ct07-keybrowser](https://github.com/karpfish2/ct07-keybrowser) |
 | **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
