@@ -22,9 +22,11 @@
 | `KeyPhone.apk` | `io.github.keyphone` | назначается звонилкой по умолчанию |
 | `KeySMS.apk` | `io.github.keysms` | назначается SMS-приложением по умолчанию |
 | `KeySnake.apk` | `io.github.keysnake` | |
+| `KeyTorch.apk` | `io.github.keytorch` | фонарик, стробоскоп, SOS и азбука Морзе |
 | `T9Support.apk` | `com.sprd.t9env` | пустышка для T9-клавиатуры |
 | `KeyBrowser.apk` | `io.github.keybrowser` | |
-| `KeyGram.apk` | `io.github.keygram` | 10 МБ, внутри TDLib |
+| `KeyGram.apk` | `io.github.keygram` | 10 МБ, обычный Telegram (внутри TDLib) |
+| `KeyGram-Xray.apk` | `io.github.keygram` | 22 МБ, TDLib + встроенный Xray SOCKS5 (без TUN) и QR-настройка перед входом |
 | `KeyVPN.apk` | `io.github.keyvpn` | 12 МБ, внутри Xray |
 
 **TT9.apk** (Traditional T9 v60.0 full, 214 МБ) в репозиторий не входит: GitHub
