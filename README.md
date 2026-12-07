@@ -33,6 +33,13 @@
 | **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
 | **KeyVPN** | VPN-клиент на Xray с TUN | [ct07-keyvpn](https://github.com/karpfish2/ct07-keyvpn) |
 
+## LineageOS 14.1
+
+[ct07-lineage](https://github.com/karpfish2/ct07-lineage) — сборка LineageOS 14.1 (Android 7.1.2)
+для CT07: в систему вшиты Key-приложения и TT9, в boot — Magisk и патч ядра,
+после которого фонарик работает сразу. Готовый zip:
+[релиз v1.0](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.0).
+
 ## Скриншоты
 
 Сняты на самом CT07 (240×320). У T9Support нет интерфейса.
