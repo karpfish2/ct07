@@ -26,6 +26,7 @@
 | **KeySMS** | SMS-клиент с T9 и двумя SIM | [ct07-keysms](https://github.com/karpfish2/ct07-keysms) |
 | **KeySnake** | ретро-змейка в стиле ЖК-экрана | [ct07-keysnake](https://github.com/karpfish2/ct07-keysnake) |
 | **KeyBlocks** | тетрис: стакан 10×20, 7 фигур, запас, уровни | [ct07-keyblocks](https://github.com/karpfish2/ct07-keyblocks) |
+| **Key2048** | классическая 2048: сохранение партии, рекорд и отмена ходов | [ct07-key2048](https://github.com/karpfish2/ct07-key2048) |
 | **KeyTorch** | фонарик, стробоскоп, SOS и азбука Морзе | [ct07-keytorch](https://github.com/karpfish2/ct07-keytorch) |
 | **KeyMagisk** | управление Magisk с кнопок: root, модули, DenyList, журнал | [ct07-keymagisk](https://github.com/karpfish2/ct07-keymagisk) |
 | **KeyLock** | экран блокировки под кнопки: часы, счётчики, разблокировка удержанием `*` | [ct07-keylock](https://github.com/karpfish2/ct07-keylock) |
@@ -75,7 +76,7 @@
 <td align="center"><img src="docs/screenshots/keyvpn.png" width="160"><br><b>KeyVPN</b></td>
 <td align="center"><img src="docs/screenshots/keyblocks.png" width="160"><br><b>KeyBlocks</b></td>
 <td align="center"><img src="docs/screenshots/keylock.png" width="160"><br><b>KeyLock</b></td>
-<td></td>
+<td align="center"><img src="docs/screenshots/key2048.png" width="160"><br><b>Key2048</b></td>
 </tr>
 </table>
 
