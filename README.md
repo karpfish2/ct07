@@ -28,6 +28,7 @@
 | **KeyBlocks** | тетрис: стакан 10×20, 7 фигур, запас, уровни | [ct07-keyblocks](https://github.com/karpfish2/ct07-keyblocks) |
 | **KeyTorch** | фонарик, стробоскоп, SOS и азбука Морзе | [ct07-keytorch](https://github.com/karpfish2/ct07-keytorch) |
 | **KeyMagisk** | управление Magisk с кнопок: root, модули, DenyList, журнал | [ct07-keymagisk](https://github.com/karpfish2/ct07-keymagisk) |
+| **KeyLock** | экран блокировки под кнопки: часы, счётчики, разблокировка удержанием `*` | [ct07-keylock](https://github.com/karpfish2/ct07-keylock) |
 | **T9Support** | пустышка `com.sprd.t9env` для совместимости с T9 | [ct07-t9support](https://github.com/karpfish2/ct07-t9support) |
 | **KeyBrowser** | браузер на системном WebView с управлением кнопками | [ct07-keybrowser](https://github.com/karpfish2/ct07-keybrowser) |
 | **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
@@ -38,7 +39,8 @@
 [ct07-lineage](https://github.com/karpfish2/ct07-lineage) — сборка LineageOS 14.1 (Android 7.1.2)
 для CT07: в систему вшиты Key-приложения и TT9, в boot — Magisk и патч ядра,
 после которого фонарик работает сразу. Готовый zip:
-[релиз v1.0](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.0).
+[релиз v1.1](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.1).
+В нём 20 Key-приложений, включая KeyLock — свой экран блокировки под кнопки.
 
 ## Скриншоты
 
@@ -72,7 +74,8 @@
 <tr>
 <td align="center"><img src="docs/screenshots/keyvpn.png" width="160"><br><b>KeyVPN</b></td>
 <td align="center"><img src="docs/screenshots/keyblocks.png" width="160"><br><b>KeyBlocks</b></td>
-<td></td><td></td>
+<td align="center"><img src="docs/screenshots/keylock.png" width="160"><br><b>KeyLock</b></td>
+<td></td>
 </tr>
 </table>
 
@@ -85,7 +88,7 @@
 | `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
 | `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
 | `apk/` | Готовые APK Key* и T9Support (TT9 скачивается отдельно, см. `apk/README.md`) |
-| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.1](https://github.com/karpfish2/ct07/releases/tag/v1.1) со всеми APK сразу |
+| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.2](https://github.com/karpfish2/ct07/releases/tag/v1.2) со всеми APK сразу |
 | `scripts/build.sh` | Сборка APK без Gradle: aapt2 → javac → d8 → zipalign → apksigner |
 | `scripts/ct07-install.sh` | Установка APK на CT07 с обходом «режима мыши» |
 | `scripts/fetch-tt9.sh` | Скачать Traditional T9 v60.0 full в `apk/TT9.apk` |

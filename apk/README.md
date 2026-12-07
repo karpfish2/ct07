@@ -26,6 +26,7 @@
 | `KeyBlocks.apk` | `io.github.keyblocks` | тетрис: 10×20, запас, уровни |
 | `KeyTorch.apk` | `io.github.keytorch` | фонарик, стробоскоп, SOS и азбука Морзе |
 | `KeyMagisk.apk` | `io.github.keymagisk` | управление Magisk с кнопок, нужен root |
+| `KeyLock.apk` | `io.github.keylock` | экран блокировки под кнопки; системное приложение, вшит в LineageOS |
 | `T9Support.apk` | `com.sprd.t9env` | пустышка для T9-клавиатуры |
 | `KeyBrowser.apk` | `io.github.keybrowser` | |
 | `KeyGram.apk` | `io.github.keygram` | 10 МБ, обычный Telegram (внутри TDLib) |
