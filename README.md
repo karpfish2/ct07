@@ -16,6 +16,7 @@
 | **KeyCalc** | калькулятор с историей и вторым слоем клавиш | [ct07-keycalc](https://github.com/karpfish2/ct07-keycalc) |
 | **KeyClock** | часы, будильник, таймер, секундомер | [ct07-keyclock](https://github.com/karpfish2/ct07-keyclock) |
 | **KeyGallery** | галерея, видеоплеер, обрезка фото | [ct07-keygallery](https://github.com/karpfish2/ct07-keygallery) |
+| **KeyCamera** | камера: фото, видео, вспышка, таймер, эффекты | [ct07-keycamera](https://github.com/karpfish2/ct07-keycamera) |
 | **KeyRecorder** | диктофон с фоновой записью | [ct07-keyrecorder](https://github.com/karpfish2/ct07-keyrecorder) |
 | **KeyFiles** | файловый менеджер, выбор файлов, просмотр текста | [ct07-keyfiles](https://github.com/karpfish2/ct07-keyfiles) |
 | **KeyCalendar** | календарь с событиями и напоминаниями | [ct07-keycalendar](https://github.com/karpfish2/ct07-keycalendar) |
@@ -122,6 +123,7 @@ Android SDK (aapt2). Перед удалением каждого пакета �
 `KeyBrowser`, `KeyGram` и `KeyVPN` в деблоатер не входят: это крупные
 необязательные приложения. Их удобнее ставить из их репозиториев (`./install.sh`)
 или вручную: `./scripts/ct07-install.sh apk/KeyBrowser.apk .BrowserActivity`.
+`KeyCamera` тоже ставится отдельно — из её репозитория или релиза.
 
 ## Сборка приложений
 
