@@ -24,6 +24,7 @@
 | `KeySMS.apk` | `io.github.keysms` | назначается SMS-приложением по умолчанию |
 | `KeySnake.apk` | `io.github.keysnake` | |
 | `KeyBlocks.apk` | `io.github.keyblocks` | тетрис: 10×20, запас, уровни |
+| `Key2048.apk` | `io.github.key2048` | классическая 2048: сохранение партии, рекорд, отмена ходов |
 | `KeyGames.apk` | `io.github.keygames` | сборник: 2048, Блоки, Змейка, Дино, Flappy Bird |
 | `KeyTorch.apk` | `io.github.keytorch` | фонарик, стробоскоп, SOS и азбука Морзе |
 | `KeyMagisk.apk` | `io.github.keymagisk` | управление Magisk с кнопок, нужен root |
