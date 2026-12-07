@@ -61,7 +61,7 @@ $Apps = @(
     @{ Name = 'KeyContacts'; Pkg = 'io.github.keycontacts'; Dir = 'contacts'; Perms = @('READ_CONTACTS', 'WRITE_CONTACTS', 'CALL_PHONE', 'READ_PHONE_STATE', 'READ_EXTERNAL_STORAGE', 'WRITE_EXTERNAL_STORAGE') },
     @{ Name = 'KeyPhone';    Pkg = 'io.github.keyphone';    Dir = 'phone';    Perms = @('CALL_PHONE', 'READ_CALL_LOG', 'WRITE_CALL_LOG', 'READ_CONTACTS', 'READ_PHONE_STATE') },
     @{ Name = 'KeySMS';      Pkg = 'io.github.keysms';      Dir = 'sms';      Perms = @('READ_SMS', 'SEND_SMS', 'RECEIVE_SMS', 'RECEIVE_MMS', 'RECEIVE_WAP_PUSH', 'READ_CONTACTS', 'READ_PHONE_STATE', 'CALL_PHONE') },
-    @{ Name = 'KeySnake';    Pkg = 'io.github.keysnake';    Dir = 'snake';    Perms = @() },
+    @{ Name = 'KeyGames';    Pkg = 'io.github.keygames';    Dir = 'games';    Perms = @() },
     # Пустышка без кода: T9-клавиатура Nikie требует пакет «com.sprd*», иначе на каждое нажатие
     # «Nikie soft envirnment error 2». Единственный такой стоковый пакет — калькулятор (apps\t9support).
     @{ Name = 'T9Support';   Pkg = 'com.sprd.t9env';        Dir = 't9support'; Perms = $null },

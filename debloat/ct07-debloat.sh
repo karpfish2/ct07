@@ -63,7 +63,7 @@ APPS=(
 "KeyContacts|io.github.keycontacts|.ContactsActivity|contacts|READ_CONTACTS WRITE_CONTACTS CALL_PHONE READ_PHONE_STATE READ_EXTERNAL_STORAGE WRITE_EXTERNAL_STORAGE"
 "KeyPhone|io.github.keyphone|.PhoneActivity|phone|CALL_PHONE READ_CALL_LOG WRITE_CALL_LOG READ_CONTACTS READ_PHONE_STATE"
 "KeySMS|io.github.keysms|.SmsActivity|sms|READ_SMS SEND_SMS RECEIVE_SMS RECEIVE_MMS RECEIVE_WAP_PUSH READ_CONTACTS READ_PHONE_STATE CALL_PHONE"
-"KeySnake|io.github.keysnake|.SnakeActivity|snake|"
+"KeyGames|io.github.keygames|.GamesActivity|games|"
 # Пустышка без кода: T9-клавиатура Nikie требует пакет «com.sprd*», иначе на каждое нажатие
 # «Nikie soft envirnment error 2». Единственный такой стоковый пакет — калькулятор (apps/t9support).
 "T9Support|com.sprd.t9env|-|t9support|-"
