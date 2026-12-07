@@ -1,6 +1,6 @@
 # Готовые APK
 
-Собраны из соответствующих репозиториев приложений на 2026-12-04.
+Собраны из соответствующих репозиториев приложений на 2026-12-07.
 Основные приложения ставит деблоатер (`debloat/ct07-debloat.sh --apply --install`),
 остальные — вручную:
 
@@ -14,6 +14,7 @@
 | `KeyCalc.apk` | `io.github.keycalc` | |
 | `KeyClock.apk` | `io.github.keyclock` | |
 | `KeyGallery.apk` | `io.github.keygallery` | |
+| `KeyCamera.apk` | `io.github.keycamera` | фото, видео, вспышка, таймер, эффекты |
 | `KeyRecorder.apk` | `io.github.keyrec` | |
 | `KeyFiles.apk` | `io.github.keyfiles` | |
 | `KeyCalendar.apk` | `io.github.keycal` | |
@@ -22,7 +23,9 @@
 | `KeyPhone.apk` | `io.github.keyphone` | назначается звонилкой по умолчанию |
 | `KeySMS.apk` | `io.github.keysms` | назначается SMS-приложением по умолчанию |
 | `KeySnake.apk` | `io.github.keysnake` | |
+| `KeyBlocks.apk` | `io.github.keyblocks` | тетрис: 10×20, запас, уровни |
 | `KeyTorch.apk` | `io.github.keytorch` | фонарик, стробоскоп, SOS и азбука Морзе |
+| `KeyMagisk.apk` | `io.github.keymagisk` | управление Magisk с кнопок, нужен root |
 | `T9Support.apk` | `com.sprd.t9env` | пустышка для T9-клавиатуры |
 | `KeyBrowser.apk` | `io.github.keybrowser` | |
 | `KeyGram.apk` | `io.github.keygram` | 10 МБ, обычный Telegram (внутри TDLib) |
