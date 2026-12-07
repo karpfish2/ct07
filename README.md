@@ -27,6 +27,7 @@
 | **KeySnake** | ретро-змейка в стиле ЖК-экрана | [ct07-keysnake](https://github.com/karpfish2/ct07-keysnake) |
 | **KeyBlocks** | тетрис: стакан 10×20, 7 фигур, запас, уровни | [ct07-keyblocks](https://github.com/karpfish2/ct07-keyblocks) |
 | **Key2048** | классическая 2048: сохранение партии, рекорд и отмена ходов | [ct07-key2048](https://github.com/karpfish2/ct07-key2048) |
+| **KeyGames** | сборник пяти игр: 2048, «Блоки», «Змейка», Google Dino и Flappy Bird | [ct07-keygames](https://github.com/karpfish2/ct07-keygames) |
 | **KeyTorch** | фонарик, стробоскоп, SOS и азбука Морзе | [ct07-keytorch](https://github.com/karpfish2/ct07-keytorch) |
 | **KeyMagisk** | управление Magisk с кнопок: root, модули, DenyList, журнал | [ct07-keymagisk](https://github.com/karpfish2/ct07-keymagisk) |
 | **KeyLock** | экран блокировки под кнопки: часы, счётчики, разблокировка удержанием `*` | [ct07-keylock](https://github.com/karpfish2/ct07-keylock) |
@@ -78,6 +79,12 @@
 <td align="center"><img src="docs/screenshots/keylock.png" width="160"><br><b>KeyLock</b></td>
 <td align="center"><img src="docs/screenshots/key2048.png" width="160"><br><b>Key2048</b></td>
 </tr>
+<tr>
+<td align="center"><img src="docs/screenshots/keygames.png" width="160"><br><b>KeyGames</b></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
 </table>
 
 ## Что в этом репозитории
@@ -89,7 +96,7 @@
 | `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
 | `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
 | `apk/` | Готовые APK Key* и T9Support (TT9 скачивается отдельно, см. `apk/README.md`) |
-| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.3](https://github.com/karpfish2/ct07/releases/tag/v1.3) со всеми APK сразу |
+| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.4](https://github.com/karpfish2/ct07/releases/tag/v1.4) со всеми APK сразу |
 | `scripts/build.sh` | Сборка APK без Gradle: aapt2 → javac → d8 → zipalign → apksigner |
 | `scripts/ct07-install.sh` | Установка APK на CT07 с обходом «режима мыши» |
 | `scripts/fetch-tt9.sh` | Скачать Traditional T9 v60.0 full в `apk/TT9.apk` |

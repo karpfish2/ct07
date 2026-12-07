@@ -24,6 +24,7 @@
 | `KeySMS.apk` | `io.github.keysms` | назначается SMS-приложением по умолчанию |
 | `KeySnake.apk` | `io.github.keysnake` | |
 | `KeyBlocks.apk` | `io.github.keyblocks` | тетрис: 10×20, запас, уровни |
+| `KeyGames.apk` | `io.github.keygames` | сборник: 2048, Блоки, Змейка, Дино, Flappy Bird |
 | `KeyTorch.apk` | `io.github.keytorch` | фонарик, стробоскоп, SOS и азбука Морзе |
 | `KeyMagisk.apk` | `io.github.keymagisk` | управление Magisk с кнопок, нужен root |
 | `KeyLock.apk` | `io.github.keylock` | экран блокировки под кнопки; системное приложение, вшит в LineageOS |
