@@ -41,9 +41,10 @@
 [ct07-lineage](https://github.com/karpfish2/ct07-lineage) — сборка LineageOS 14.1 (Android 7.1.2)
 для CT07: в систему вшиты Key-приложения и TT9, в boot — Magisk и патч ядра,
 после которого фонарик работает сразу. Готовый zip:
-[релиз v1.2](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.2).
+[релиз v1.3](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.3).
 В нём 17 Key-приложений, включая KeyLock — свой экран блокировки под кнопки — и KeyGames,
-сборник игр 2048, Блоки, Змейка, Дино и Flappy Bird.
+сборник игр 2048, Блоки, Змейка, Дино и Flappy Bird. С v1.3 — свои splash и бут-анимация
+(клавиатура 3×3 с бегущей подсветкой и надписью «CT07 Key») и ASCII-баннер в установщике.
 
 ## Скриншоты
 
