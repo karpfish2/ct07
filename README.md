@@ -17,6 +17,7 @@
 | **KeyClock** | часы, будильник, таймер, секундомер | [ct07-keyclock](https://github.com/karpfish2/ct07-keyclock) |
 | **KeyGallery** | галерея, видеоплеер, обрезка фото | [ct07-keygallery](https://github.com/karpfish2/ct07-keygallery) |
 | **KeyCamera** | камера: фото, видео, вспышка, таймер, эффекты | [ct07-keycamera](https://github.com/karpfish2/ct07-keycamera) |
+| **KeyPhoto** | фоторедактор: яркость, контраст, 9 фильтров, поворот, отражение, обрезка | [ct07-keyphoto](https://github.com/karpfish2/ct07-keyphoto) |
 | **KeyRecorder** | диктофон с фоновой записью | [ct07-keyrecorder](https://github.com/karpfish2/ct07-keyrecorder) |
 | **KeyFiles** | файловый менеджер, выбор файлов, просмотр текста | [ct07-keyfiles](https://github.com/karpfish2/ct07-keyfiles) |
 | **KeyCalendar** | календарь с событиями и напоминаниями | [ct07-keycalendar](https://github.com/karpfish2/ct07-keycalendar) |
@@ -83,7 +84,7 @@
 </tr>
 <tr>
 <td align="center"><img src="docs/screenshots/keygames.png" width="160"><br><b>KeyGames</b></td>
-<td></td>
+<td align="center"><img src="docs/screenshots/keyphoto.png" width="160"><br><b>KeyPhoto</b></td>
 <td></td>
 <td></td>
 </tr>
@@ -98,7 +99,7 @@
 | `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
 | `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
 | `apk/` | Готовые APK Key* и T9Support (TT9 скачивается отдельно, см. `apk/README.md`) |
-| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.4](https://github.com/karpfish2/ct07/releases/tag/v1.4) со всеми APK сразу |
+| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.5](https://github.com/karpfish2/ct07/releases/tag/v1.5) со всеми APK сразу |
 | `scripts/build.sh` | Сборка APK без Gradle: aapt2 → javac → d8 → zipalign → apksigner |
 | `scripts/ct07-install.sh` | Установка APK на CT07 с обходом «режима мыши» |
 | `scripts/fetch-tt9.sh` | Скачать Traditional T9 v60.0 full в `apk/TT9.apk` |

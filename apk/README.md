@@ -1,6 +1,6 @@
 # Готовые APK
 
-Собраны из соответствующих репозиториев приложений на 2026-12-07.
+Собраны из соответствующих репозиториев приложений на 2026-12-08.
 Основные приложения ставит деблоатер (`debloat/ct07-debloat.sh --apply --install`),
 остальные — вручную:
 
@@ -15,6 +15,7 @@
 | `KeyClock.apk` | `io.github.keyclock` | |
 | `KeyGallery.apk` | `io.github.keygallery` | |
 | `KeyCamera.apk` | `io.github.keycamera` | фото, видео, вспышка, таймер, эффекты |
+| `KeyPhoto.apk` | `io.github.keyphoto` | фоторедактор: фильтры, поворот, отражение, обрезка; сохраняет в `Pictures/KeyPhoto` |
 | `KeyRecorder.apk` | `io.github.keyrec` | |
 | `KeyFiles.apk` | `io.github.keyfiles` | |
 | `KeyCalendar.apk` | `io.github.keycal` | |
