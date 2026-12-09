@@ -1,6 +1,6 @@
 # Готовые APK
 
-Собраны из соответствующих репозиториев приложений на 2026-12-08.
+Собраны из соответствующих репозиториев приложений на 2026-12-10.
 Основные приложения ставит деблоатер (`debloat/ct07-debloat.sh --apply --install`),
 остальные — вручную:
 
@@ -29,7 +29,7 @@
 | `KeyGames.apk` | `io.github.keygames` | сборник: 2048, Блоки, Змейка, Дино, Flappy Bird |
 | `KeyTorch.apk` | `io.github.keytorch` | фонарик, стробоскоп, SOS и азбука Морзе |
 | `KeyMagisk.apk` | `io.github.keymagisk` | управление Magisk с кнопок, нужен root |
-| `KeyLock.apk` | `io.github.keylock` | экран блокировки под кнопки; системное приложение, вшит в LineageOS |
+| `KeyLock.apk` | `io.github.keylock` | экран блокировки под кнопки, «Сейчас играет»; системное приложение, вшит в LineageOS |
 | `T9Support.apk` | `com.sprd.t9env` | пустышка для T9-клавиатуры |
 | `KeyBrowser.apk` | `io.github.keybrowser` | |
 | `KeyGram.apk` | `io.github.keygram` | 10 МБ, обычный Telegram (внутри TDLib) |

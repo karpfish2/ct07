@@ -31,7 +31,7 @@
 | **KeyGames** | сборник пяти игр: 2048, «Блоки», «Змейка», Google Dino и Flappy Bird | [ct07-keygames](https://github.com/karpfish2/ct07-keygames) |
 | **KeyTorch** | фонарик, стробоскоп, SOS и азбука Морзе | [ct07-keytorch](https://github.com/karpfish2/ct07-keytorch) |
 | **KeyMagisk** | управление Magisk с кнопок: root, модули, DenyList, журнал | [ct07-keymagisk](https://github.com/karpfish2/ct07-keymagisk) |
-| **KeyLock** | экран блокировки под кнопки: часы, счётчики, разблокировка удержанием `*` | [ct07-keylock](https://github.com/karpfish2/ct07-keylock) |
+| **KeyLock** | экран блокировки под кнопки: часы, счётчики, «Сейчас играет», разблокировка удержанием `*` | [ct07-keylock](https://github.com/karpfish2/ct07-keylock) |
 | **T9Support** | пустышка `com.sprd.t9env` для совместимости с T9 | [ct07-t9support](https://github.com/karpfish2/ct07-t9support) |
 | **KeyBrowser** | браузер на системном WebView с управлением кнопками | [ct07-keybrowser](https://github.com/karpfish2/ct07-keybrowser) |
 | **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
@@ -42,10 +42,11 @@
 [ct07-lineage](https://github.com/karpfish2/ct07-lineage) — сборка LineageOS 14.1 (Android 7.1.2)
 для CT07: в систему вшиты Key-приложения и TT9, в boot — Magisk и патч ядра,
 после которого фонарик работает сразу. Готовый zip:
-[релиз v1.3](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.3).
-В нём 17 Key-приложений, включая KeyLock — свой экран блокировки под кнопки — и KeyGames,
-сборник игр 2048, Блоки, Змейка, Дино и Flappy Bird. С v1.3 — свои splash и бут-анимация
-(клавиатура 3×3 с бегущей подсветкой и надписью «CT07 Key») и ASCII-баннер в установщике.
+[релиз v1.4](https://github.com/karpfish2/ct07-lineage/releases/tag/v1.4).
+В нём 17 Key-приложений, включая KeyLock — свой экран блокировки под кнопки с карточкой
+«Сейчас играет» — и KeyGames, сборник игр 2048, Блоки, Змейка, Дино и Flappy Bird.
+С v1.3 — свои splash и бут-анимация (клавиатура 3×3 с бегущей подсветкой и надписью
+«CT07 Key») и ASCII-баннер в установщике.
 
 ## Скриншоты
 
