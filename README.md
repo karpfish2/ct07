@@ -101,7 +101,7 @@
 | `debloat/README.md` | Журнал debloat: что и почему удаляется, как откатить |
 | `debloat/FM_RADIO.md` | Почему своё FM-радио сделать нельзя |
 | `apk/` | Готовые APK Key* и T9Support (TT9 скачивается отдельно, см. `apk/README.md`) |
-| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.5](https://github.com/karpfish2/ct07/releases/tag/v1.5) со всеми APK сразу |
+| [Releases](https://github.com/karpfish2/ct07/releases) | [Общий релиз v1.6](https://github.com/karpfish2/ct07/releases/tag/v1.6) со всеми APK сразу |
 | `scripts/build.sh` | Сборка APK без Gradle: aapt2 → javac → d8 → zipalign → apksigner |
 | `scripts/ct07-install.sh` | Установка APK на CT07 с обходом «режима мыши» |
 | `scripts/fetch-tt9.sh` | Скачать Traditional T9 v60.0 full в `apk/TT9.apk` |
