@@ -35,6 +35,7 @@
 | `KeyGram.apk` | `io.github.keygram` | 10 МБ, обычный Telegram (внутри TDLib) |
 | `KeyGram-Xray.apk` | `io.github.keygram` | 22 МБ, TDLib + встроенный Xray SOCKS5 (без TUN) и QR-настройка перед входом |
 | `KeyVPN.apk` | `io.github.keyvpn` | 12 МБ, внутри Xray |
+| `KeyDeepSeek.apk` | `io.github.keydeepseek` | клиент DeepSeek: чат, модели, фото с камеры, QR-ключ, свой endpoint |
 
 **TT9.apk** (Traditional T9 v60.0 full, 214 МБ) в репозиторий не входит: GitHub
 не принимает файлы больше 100 МБ. Скачайте его в эту папку:

@@ -36,6 +36,7 @@
 | **KeyBrowser** | браузер на системном WebView с управлением кнопками | [ct07-keybrowser](https://github.com/karpfish2/ct07-keybrowser) |
 | **KeyGram** | клиент Telegram на TDLib | [ct07-keygram](https://github.com/karpfish2/ct07-keygram) |
 | **KeyVPN** | VPN-клиент на Xray с TUN | [ct07-keyvpn](https://github.com/karpfish2/ct07-keyvpn) |
+| **KeyDeepSeek** | клиент DeepSeek API: чат, модели, фото с камеры, ключ по QR, свой endpoint | [ct07-keydeepseek](https://github.com/karpfish2/ct07-keydeepseek) |
 
 ## LineageOS 14.1
 
@@ -86,7 +87,7 @@
 <tr>
 <td align="center"><img src="docs/screenshots/keygames.png" width="160"><br><b>KeyGames</b></td>
 <td align="center"><img src="docs/screenshots/keyphoto.png" width="160"><br><b>KeyPhoto</b></td>
-<td></td>
+<td align="center"><img src="docs/screenshots/keydeepseek.png" width="160"><br><b>KeyDeepSeek</b></td>
 <td></td>
 </tr>
 </table>
